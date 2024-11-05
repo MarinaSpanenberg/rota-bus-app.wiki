@@ -8,6 +8,6 @@ A funcionalidade de cadastro de passageiros permite a criação de contas median
 Passageiro/Empresa preenche formulário de cadastro; 
 sistema valida informações e cria um perfil de usuário; 
 
-**Login com Usuário e Senha:**
+* **Login com Usuário e Senha:**
 A funcionalidade de login permite que usuários autenticados acessem suas contas. **Casos de Uso:** Usuário insere e-mail e senha; 
 sistema verifica credenciais e permite acesso.
