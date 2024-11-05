@@ -1,2 +1,4 @@
 # Visão Geral do Projeto
-O **Rota Bus** é um app destinado para facilitar o acesso aos ônibus de transporte público da cidade de Passo Fundo. Seu principal objetivo é garantir que o usuário possa encontrar paradas, se informar sobre os horários de chegada e rotas do ônibus de sua preferência. O app também é voltado para as empresas de transporte público da cidade, permitindo que elas realizam o cadastro de suas frotas e tenham acesso em tempo real aonde cada um de seus ônibus está.
+O **RotaBus** é um aplicativo desenvolvido para otimizar o acesso ao transporte público urbano na cidade de Passo Fundo. Seu principal objetivo é proporcionar aos passageiros uma maneira eficiente de localizar pontos de ônibus, obter informações atualizadas sobre os horários de chegada e visualizar as rotas dos ônibus de sua preferência.
+
+Além de servir aos usuários, o RotaBus também oferece funcionalidades voltadas para as empresas de transporte público. As empresas podem cadastrar suas frotas no aplicativo e monitorar em tempo real a localização de cada ônibus, melhorando a gestão e a eficiência do serviço prestado
