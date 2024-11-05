@@ -1,3 +1,7 @@
+O RotaBus oferece um conjunto robusto de funcionalidades que visam simplificar o transporte público para passageiros e empresas. Com cadastro fácil, login seguro, busca eficiente de rotas, e visualização em tempo real, o RotaBus proporciona uma experiência de uso intuitiva e prática. As empresas podem gerenciar suas frotas e comunicar problemas rapidamente, enquanto os passageiros beneficiam-se de informações precisas e atualizadas sobre suas rotas favoritas.
+
+**Funcionalidades do Software:**
+
 * **Cadastro de Passageiros e Empresas:**
 A funcionalidade de cadastro de passageiros permite a criação de contas mediante o fornecimento de informações básicas, como nome de usuário, endereço de e-mail e senha. Entretanto, o cadastro das empresas só permite a criação de contas mediante ao fornecimento do cnpj, endereço de e-mail e senha. 
 
