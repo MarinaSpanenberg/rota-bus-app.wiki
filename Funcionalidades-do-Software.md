@@ -1,1 +1,2 @@
 # Funcionalidades do Software
+ 
