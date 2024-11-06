@@ -13,4 +13,10 @@ A funcionalidade de login permite que usuários autenticados acessem suas contas
 sistema verifica credenciais e permite acesso.
 
 * **Buscar rotas:**
-A funcionalidade de buscar rotas funciona usando uma barra de pesquisa.  
+A funcionalidade de busca de rotas opera através de uma barra de pesquisa intuitiva. **Casos de Uso:** Usuário insere termos de pesquisa (ex.: bairro, número da linha); sistema retorna uma lista de rotas correspondentes.
+
+* **Visualização de Detalhes das Paradas:**
+A funcionalidade de visualização de detalhes das paradas exibe informações essenciais para o usuário. **Casos de Uso:** Usuário seleciona uma parada; sistema exibe detalhes como localização, horários de chegada e partida.
+
+* **Escolha de Ônibus e Visualização de Mapa em Tempo Real:**
+Permite que usuários escolham um ônibus e acompanhem seu percurso em um mapa. **Casos de Uso:** Usuário seleciona uma rota e um ônibus específico; sistema mostra a localização atual do ônibus em um mapa em tempo real.
