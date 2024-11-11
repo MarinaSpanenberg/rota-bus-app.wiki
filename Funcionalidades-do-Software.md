@@ -58,25 +58,35 @@ Permite que as empresas podem notificar passageiros sobre problemas na operaçã
 
 **Diagrama de Caso de Uso:**
 
-Acessar informações sobre rotas/linhas de ônibus
-<<include>>
-Pesquisar rotas/linhas de ônibus
-<<Include>>
-Listar pesquisa
-Criar conta
-<<include>>
-Fazer login
-<<extend>>
-Excluir conta
-<<include>>
-Editar conta
-Cadastrar rotas/linhas de ônibus
-<<Include>>
-Inserir informações sobre as rotas e linhas de ônibus
-<<Include>>
-<<Include>>
-Informar sobre futuros desvios do ônibus
-Coordenadas do mapa
+graph TD
+    A[Passageiro] -->|Realizar| B(Login com E-mail e Senha)
+    A -->|Cadastrar| C(Cadastro de Passageiros e Empresas)
+    A -->|Pesquisar| D(Busca de Rotas)
+    A -->|Visualizar| E(Detalhes das Paradas)
+    A -->|Escolher| F(Ônibus e Visualização de Mapa)
+    A -->|Editar| G(Editar Informações)
+    A -->|Deletar| H(Deletar Conta)
+    A -->|Favoritar| I(Favoritar Ônibus/Paradas)
 
+    J[Empresa] -->|Cadastrar| K(Cadastro de Ônibus e Rotas)
+    J -->|Visualizar| L(Visualização em Tempo Real)
+    J -->|Editar| M(Editar Informações de Ônibus)
+    J -->|Cancelar| N(Cancelar Cadastro)
+    J -->|Notificar| O(Notificação de Problemas)
 
+    subgraph Funcionalidades do Sistema
+    B
+    C
+    D
+    E
+    F
+    G
+    H
+    I
+    K
+    L
+    M
+    N
+    O
+    end
 
