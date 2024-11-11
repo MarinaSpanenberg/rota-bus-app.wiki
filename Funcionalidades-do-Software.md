@@ -58,7 +58,25 @@ Permite que as empresas podem notificar passageiros sobre problemas na operaçã
 
 **Diagrama de Caso de Uso:**
 
-
+Acessar informações sobre rotas/linhas de ônibus
+<<include>>
+Pesquisar rotas/linhas de ônibus
+<<Include>>
+Listar pesquisa
+Criar conta
+<<include>>
+Fazer login
+<<extend>>
+Excluir conta
+<<include>>
+Editar conta
+Cadastrar rotas/linhas de ônibus
+<<Include>>
+Inserir informações sobre as rotas e linhas de ônibus
+<<Include>>
+<<Include>>
+Informar sobre futuros desvios do ônibus
+Coordenadas do mapa
 
 
 
