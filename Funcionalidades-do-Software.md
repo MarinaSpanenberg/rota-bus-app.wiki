@@ -30,7 +30,7 @@ Permite que as empresas possam acompanhar a localização de seus ônibus em tem
 * **Notificação de Problemas aos Passageiros:**
 Permite que as empresas podem notificar passageiros sobre problemas na operação dos ônibus. **Casos de Uso:** Empresa envia uma notificação através do sistema; sistema entrega a notificação aos passageiros afetados.
 
-**Requisitos Funcionais: **
+**Requisitos Funcionais:**
 
 1. O sistema deve permitir que os usuários façam login com e-mail e senha, como passageiro e empresa. 
 2. O sistema deve enviar notificações para o e-mail cadastrado pelo usuário, caso ele clique no botão “Esqueci minha senha”.
@@ -44,7 +44,7 @@ Permite que as empresas podem notificar passageiros sobre problemas na operaçã
 10. O sistema deve permitir que as empresas editem as informações relacionadas a seus ônibus.
 11. O sistema deve permitir que as empresas cancelem seu cadastro no app.
 
-**Requisitos não funcionais: **
+**Requisitos não funcionais:**
 
 1. O sistema deve responder a todas as requisições em até 2 segundos.
 2. O sistema deve enviar uma notificação para o usuário quando o ônibus estiver perto.
