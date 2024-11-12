@@ -44,7 +44,7 @@
 
 * **Notificação de Problemas aos Passageiros:**
 
-1. No painel de controle da empresa, selecione "Enviar Notificação".
+1. No painel de controle da empresa, selecione "Criar noticias".
 2. Escreva a mensagem e envie para os passageiros afetados.
 
 
