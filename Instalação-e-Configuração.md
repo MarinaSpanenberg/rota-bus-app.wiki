@@ -3,11 +3,14 @@
 1. Pré-requisitos instalação 
 
 Sistemas Operacionais Suportados: Android e iOS.
+
 Software Necessário:
 Node.js: Para desenvolvimento e compilação do aplicativo.
+
 Expo CLI: Ferramenta para gerenciar e compilar projetos React Native.
 Android Studio (para emulação e desenvolvimento no Android).
 Xcode (para emulação e desenvolvimento no iOS).
+
 Bibliotecas e Pacotes:
 React Native: Framework principal para o desenvolvimento.
 Axios: Para chamadas de API.
