@@ -17,7 +17,7 @@ React Navigation: Para navegação entre telas.
 
 Instalação do Node.js e Expo CLI
 
-Node.js: Baixe e instale a versão LTS do [Node.js](https://nodejs.org/).
+Node.js: Baixe e instale a versão LTS do Node.js.
 
 Instalação de Dependências
 
