@@ -1,7 +1,5 @@
 # Requisitos Não Funcionais
 
-Requisitos não funcionais:
-
 O sistema deve responder a todas as requisições em até 2 segundos.
 O sistema deve enviar uma notificação para o usuário quando o ônibus estiver perto.
 O sistema deve permitir que o usuário favorite seus ônibus/paradas mais utilizadas e separe eles em um menu específico.
