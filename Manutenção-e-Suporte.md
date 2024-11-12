@@ -45,7 +45,7 @@ Mensagem: Falha ao buscar rota: ID não encontrado
 2. Verifique a integridade dos dados após a restauração para garantir que tudo está correto;
 
 **Como Reportar Bugs:**
-*Guia para Usuários:
+***Guia para Usuários:**
 1. Acesse a seção de suporte no aplicativo RotaBus.
 2. Clique em "Reportar um Problema".
 3. Preencha o formulário com detalhes sobre o bug encontrado, incluindo passos para reproduzi-lo, e anexar capturas de tela se possível.
@@ -56,6 +56,6 @@ Mensagem: Falha ao buscar rota: ID não encontrado
 2. Documente o bug encontrado, incluindo qualquer informação relevante dos logs e do sistema.
 3. Reporte o bug à equipe de desenvolvimento usando a ferramenta de gerenciamento de bugs (ex.: JIRA, GitHub Issues).
 
-* Exemplo de Acesso a Logs no Servidor:
+*Exemplo de Acesso a Logs no Servidor:
 1. Para visualizar os logs em tempo real, use: tail -f /var/log/rotabus/app.log;
 2. Monitore o desempenho contínuo com ferramentas como Prometheus e visualize dados no Grafana para uma gestão proativa do sistema;
