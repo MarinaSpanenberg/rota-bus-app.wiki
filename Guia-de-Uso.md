@@ -11,7 +11,7 @@
 * **Login no sistema:**
 
 1. Na tela inicial, clique em "Entrar como passageiro" ou "Entrar como empresa".
-2. Insira seu usuário ou cnpj e senha.
+2. Insira seu e-mail e senha.
 3. Clique em "Entrar" para acessar sua conta.
 
 * **Busca de Rotas:**
